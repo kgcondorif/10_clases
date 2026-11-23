@@ -32,16 +32,18 @@ int main(){
         cout << "5. Multiplicar" << endl;
         cout << "6. Dividir" << endl;
         cout << "7. Salir" << endl;
-        cout << "Eliga una opcion (1 - 7)" << endl;
+        cout << "Ingrese una opcion (1 - 7)" << endl;
         cin >> op;
 
         if (op == 1){
+            cout << "Ingrese los dos valores en orden" << endl;
             cin >> a >> b;
             casio.setNumeros(a, b);
         }
         else if (op == 2){
-            cout << "Valor del primer numero: " << casio.getPrimero() << endl;
-            cout << "Valor del segundo numero: " << casio.getSegundo() << endl;
+            cout << "Valores actuales" << endl;
+            cout << "Primer numero: " << casio.getPrimero() << endl;
+            cout << "Segundo numero: " << casio.getSegundo() << endl;
         }
         else if (op == 3){
             result = casio.sumar();
